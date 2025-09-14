@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "image_url": "https://images.unsplash.com/photo-1572730886943-08caa541e551?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Trending News 1",
+    "description": "Short description of trending news 1"
+  },
+  {
+    "id": 2,
+    "image_url": "https://images.unsplash.com/photo-1572730886943-08caa541e551?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Trending News 2",
+    "description": "Short description of trending news 2"
+  },
+  {
+    "id": 3,
+    "image_url": "https://images.unsplash.com/photo-1572730886943-08caa541e551?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Trending News 3",
+    "description": "Short description of trending news 3"
+  },
+  {
+    "id": 4,
+    "image_url": "https://images.unsplash.com/photo-1572730886943-08caa541e551?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Trending News 3",
+    "description": "Short description of trending news 3"
+  },
+  {
+    "id": 5,
+    "image_url": "https://images.unsplash.com/photo-1572730886943-08caa541e551?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Trending News 3",
+    "description": "Short description of trending news 3"
+  },
+  {
+    "id": 6,
+    "image_url": "https://images.unsplash.com/photo-1572730886943-08caa541e551?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Trending News 3",
+    "description": "Short description of trending news 3"
+  },
+  {
+    "id": 7,
+    "image_url": "https://images.unsplash.com/photo-1572730886943-08caa541e551?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "title": "Trending News 3",
+    "description": "Short description of trending news 3"
+  }
+]

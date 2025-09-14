@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Operations Manager",
+    "location": "Delhi",
+    "experience": "3+ years",
+    "image_url": "https://via.placeholder.com/100x100?text=Job+1"
+  },
+  {
+    "id": 2,
+    "title": "Production Engineer",
+    "location": "Mumbai",
+    "experience": "2+ years",
+    "image_url": "https://via.placeholder.com/100x100?text=Job+2"
+  },
+  {
+    "id": 3,
+    "title": "Quality Analyst",
+    "location": "Bangalore",
+    "experience": "5+ years",
+    "image_url": "https://via.placeholder.com/100x100?text=Job+3"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Tom Gribbin",
+    "role": "CEO, AI Metals",
+    "image_url": "https://via.placeholder.com/150?text=Tom"
+  },
+  {
+    "id": 2,
+    "name": "Maria Lopez",
+    "role": "Sustainability Expert",
+    "image_url": "https://via.placeholder.com/150?text=Maria"
+  },
+  {
+    "id": 3,
+    "name": "Akira Tanaka",
+    "role": "Operations Consultant",
+    "image_url": "https://via.placeholder.com/150?text=Akira"
+  }
+]
